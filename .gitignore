@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+
+# Rider / IntelliJ / .idea folder
+.idea/
+
+# VS Code settings (if you also use it)
+.vscode/
+
+# User-specific Visual Studio files
+*.user
+*.suo
+
+# Build logs
+*.log
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+
+# Auto-generated files
+*.cache
+*.tmp
+
+# Publish profiles
+*.pubxml
+*.publishproj
+
+# Optional: prevent accidentally committing DLLs and executables
+*.dll
+*.exe
